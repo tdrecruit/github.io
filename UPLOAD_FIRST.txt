@@ -1,0 +1,11 @@
+GITHUB UPLOAD - IMPORTANT
+
+1. Extract this ZIP.
+2. Open the extracted folder.
+3. Upload EVERY FILE shown inside it to GitHub repository root.
+4. Do NOT upload the ZIP itself.
+5. Do NOT create an assets folder manually.
+6. GitHub repository root must show index.html directly.
+7. Settings -> Pages -> Deploy from a branch -> main -> /(root).
+
+This version is self-contained. Website CSS, JavaScript and the profile image are embedded in index.html.

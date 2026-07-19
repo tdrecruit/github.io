@@ -1,0 +1,11 @@
+# Normalize source files
+* text=auto eol=lf
+
+# Treat documents and media as binary
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.svg text eol=lf
+*.zip binary

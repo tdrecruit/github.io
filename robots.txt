@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/docs/
+
+# The application PDFs remain directly accessible through portfolio buttons,
+# but this rule asks compliant search engines not to index the document files.
